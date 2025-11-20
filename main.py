@@ -21,6 +21,7 @@ def main():
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 return
+        first_player.update(dt)
         screen.fill("black")
         first_player.draw(screen)
         pygame.display.flip()
